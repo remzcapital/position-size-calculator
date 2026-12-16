@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Position Size Calculator for TradingView and MetaTrader 5"
+type: software
+authors:
+  - family-names: "Remezov"
+    given-names: "Konstantin"
+    affiliation: "Remz Capital Research"
+    website: "https://github.com/remzcapital"
+repository-code: "https://github.com/remzcapital/position-size-calculator"
+url: "https://trading-signal.pro/"
+license: MIT
+keywords:
+  - position sizing
+  - TradingView
+  - Pine Script
+  - MetaTrader 5
+  - MQL5
